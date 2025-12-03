@@ -1,0 +1,50 @@
+[
+  {
+    "id": 7,
+    "title": "Executive Portrait",
+    "category": "portrait",
+    "image": "assets/images/Wedding2.webp",
+    "hashtags": ["portrait", "business", "professional", "corporate"],
+    "description": "Professional executive portrait with clean, modern aesthetic"
+  },
+  {
+    "id": 8,
+    "title": "Natural Light Portrait",
+    "category": "portrait",
+    "image": "assets/images/Wedding3.avif",
+    "hashtags": ["portrait", "naturallight", "studio", "beauty"],
+    "description": "Beautiful natural light portrait session in studio environment"
+  },
+  {
+    "id": 9,
+    "title": "Family Portrait",
+    "category": "portrait",
+    "image": "assets/images/Wedding4.avif",
+    "hashtags": ["portrait", "family", "love", "together"],
+    "description": "Heartwarming family portrait capturing genuine connections"
+  },
+  {
+    "id": 10,
+    "title": "Creative Portrait",
+    "category": "portrait",
+    "image": "assets/images/Wedding5.jpg",
+    "hashtags": ["portrait", "creative", "artistic", "expression"],
+    "description": "Artistic portrait with dramatic lighting and creative composition"
+  },
+  {
+    "id": 11,
+    "title": "Headshot Series",
+    "category": "portrait",
+    "image": "assets/images/Wedding1.jpeg",
+    "hashtags": ["portrait", "headshot", "actor", "talent"],
+    "description": "Professional headshot series for acting portfolio"
+  },
+  {
+    "id": 12,
+    "title": "Lifestyle Portrait",
+    "category": "portrait",
+    "image": "assets/images/wedding2.webp",
+    "hashtags": ["portrait", "lifestyle", "casual", "authentic"],
+    "description": "Authentic lifestyle portrait capturing personality and character"
+  }
+]

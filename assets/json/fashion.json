@@ -1,0 +1,50 @@
+[
+  {
+    "id": 13,
+    "title": "High Fashion Editorial",
+    "category": "fashion",
+    "image": "assets/images/Wedding3.avif",
+    "hashtags": ["fashion", "editorial", "highfashion", "model"],
+    "description": "High-end fashion editorial with dramatic poses and lighting"
+  },
+  {
+    "id": 14,
+    "title": "Street Style",
+    "category": "fashion",
+    "image": "assets/images/Wedding4.avif",
+    "hashtags": ["fashion", "streetstyle", "urban", "trendy"],
+    "description": "Urban street style fashion photography with natural movement"
+  },
+  {
+    "id": 15,
+    "title": "Runway Capture",
+    "category": "fashion",
+    "image": "assets/images/Wedding5.jpg",
+    "hashtags": ["fashion", "runway", "show", "designer"],
+    "description": "Behind-the-scenes runway fashion show photography"
+  },
+  {
+    "id": 16,
+    "title": "Beauty Close-up",
+    "category": "fashion",
+    "image": "assets/images/Wedding1.jpeg",
+    "hashtags": ["fashion", "beauty", "makeup", "closeup"],
+    "description": "Intimate beauty and makeup close-up fashion photography"
+  },
+  {
+    "id": 17,
+    "title": "Fashion Portrait",
+    "category": "fashion",
+    "image": "assets/images/wedding2.webp",
+    "hashtags": ["fashion", "portrait", "model", "studio"],
+    "description": "Classic fashion portrait with elegant styling and lighting"
+  },
+  {
+    "id": 18,
+    "title": "Accessories Focus",
+    "category": "fashion",
+    "image": "assets/images/Wedding3.avif",
+    "hashtags": ["fashion", "accessories", "jewelry", "luxury"],
+    "description": "Luxury fashion accessories and jewelry photography"
+  }
+]

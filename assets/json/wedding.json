@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Romantic Sunset Ceremony",
+    "category": "wedding",
+    "image": "assets/images/Wedding1.jpeg",
+    "hashtags": ["wedding", "sunset", "romantic", "love"],
+    "description": "A beautiful sunset wedding ceremony captured in golden hour light"
+  },
+  {
+    "id": 2,
+    "title": "Garden Reception",
+    "category": "wedding",
+    "image": "assets/images/wedding2.webp",
+    "hashtags": ["wedding", "garden", "reception", "elegant"],
+    "description": "Intimate garden reception with soft natural lighting"
+  },
+  {
+    "id": 3,
+    "title": "First Dance",
+    "category": "wedding",
+    "image": "assets/images/Wedding3.avif",
+    "hashtags": ["wedding", "dance", "firstdance", "emotion"],
+    "description": "Emotional first dance moment captured with cinematic lighting"
+  },
+  {
+    "id": 4,
+    "title": "Bridal Portrait",
+    "category": "wedding",
+    "image": "assets/images/Wedding4.avif",
+    "hashtags": ["wedding", "bride", "portrait", "beauty"],
+    "description": "Stunning bridal portrait with delicate lighting and composition"
+  },
+  {
+    "id": 5,
+    "title": "Wedding Details",
+    "category": "wedding",
+    "image": "assets/images/Wedding5.jpg",
+    "hashtags": ["wedding", "details", "rings", "luxury"],
+    "description": "Luxurious wedding details showcasing rings and accessories"
+  },
+  {
+    "id": 6,
+    "title": "Bouquet Toss",
+    "category": "wedding",
+    "image": "assets/images/Wedding1.jpeg",
+    "hashtags": ["wedding", "bouquet", "tradition", "joy"],
+    "description": "Joyful bouquet toss tradition captured in motion"
+  }
+]
